@@ -1,0 +1,47 @@
+Sta se testira?
+Sta zelimo da dokazemo testom?
+Koje vrednosti prosledjujemo formi da bismo to testirali?
+
+
+
+ZADATAK 1
+
+TEST 1:
+1. Promena labela prilikom konverzije novca (Money)
+2. Ocekujemo da se tekst labele 1 promeni na EUR, a tekst labele 2 da se promeni na RSD
+3. Klik na radioButton Money
+
+TEST 2:
+1. Testiranje unosa teksta u textbox1 (input) za cekirani Mass radioButton
+2. Ocekujemo da se tekst upise u textbox1
+3. Klik na radioButton Mass
+
+TEST 3:
+1. Testiranje konverzije dana u sate
+2. Ocekujemo da ce se tacno izvrsiti konverzija u sate u okviru donjeg textbox-a.
+Ocekivana vrednost konverzije je: 48
+3. Cekiran je radioButton Time u Converter Type grupi.
+Cekiran je Hours radioButton u Time Output grupi. U textbox1 je upisan text "2".
+Klik na dugme Convert.
+
+
+
+
+
+ZADATAK 2
+
+TEST 1:
+1. Ispis teksta prilikom odabira izvodjaca iz liste ponudjenih izvodjaca
+2. Ocekujemo da se tekst ispisuje u textbox Artists Concert
+3. Klik na odabranog izvodjaca
+
+TEST 2:
+1. Testiranje dodavanja teksta iz lista Selected Artists
+2. Ocekujemo da se izvodjac upise u listu Selected Artists
+3. Selektovan je izvodjac u listi sa predlozenim izvodjacima. Klik na dugme Add.
+
+TEST 3:
+1. Testiranje tacnosti formata teksta u textbox trip itinerarv
+2. Ocekujemo da se ispise tekst u odabranom formatu
+3. Klik na format
+
